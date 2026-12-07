@@ -114,7 +114,7 @@ How the FM path works is explained in [docs/rtlsdr-fm-playback.md](docs/rtlsdr-f
 | APRS transmit | Open, see [decisions](docs/decisions.md) and [research](docs/research/aprs.md) |
 | fldigi integration over XML-RPC | Researched, see [docs/research/fldigi.md](docs/research/fldigi.md) |
 | Digirig audio and PTT (CM108 GPIO or serial) | Planned |
-| Meshcore and LoRa |
+| Meshcore and LoRa | Planned |
 
 ## Docs
 
